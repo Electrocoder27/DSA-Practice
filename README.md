@@ -144,6 +144,7 @@
 | [3876-construct-uniform-parity-array-ii](https://github.com/Electrocoder27/Leetcode-soln/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Electrocoder27/Leetcode-soln/tree/master/3903-smallest-stable-index-i) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Electrocoder27/Leetcode-soln/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Electrocoder27/Leetcode-soln/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -467,6 +468,7 @@
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Electrocoder27/Leetcode-soln/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/Electrocoder27/Leetcode-soln/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3903-smallest-stable-index-i](https://github.com/Electrocoder27/Leetcode-soln/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Electrocoder27/Leetcode-soln/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Counting
 |  |
 | ------- |
